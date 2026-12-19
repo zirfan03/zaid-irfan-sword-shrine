@@ -16,7 +16,7 @@ export default class Debug
         // Controls
         window.addEventListener('keydown', (event) =>
         {
-        if(event.key == 'j')
+        if(event.code == 'KeyJ')
             this.gui.show(this.gui._hidden)
         })
 

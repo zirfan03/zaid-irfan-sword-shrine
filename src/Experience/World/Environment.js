@@ -21,7 +21,7 @@ export default class Environment
     setSunLight()
     {
         this.ambientLight = new THREE.AmbientLight('#ffffff', 0.15)
-        this.sunLight = new THREE.DirectionalLight('#8899ff,', 0.5)
+        this.sunLight = new THREE.DirectionalLight('#9faeff', 0.5)
         this.scene.add(this.ambientLight, this.sunLight)
 
         this.debugFolder
